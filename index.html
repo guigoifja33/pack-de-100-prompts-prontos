@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Pack de 100 Prompts Prontos — R$27</title>
+    <meta name="description" content="100 prompts prontos em português para vídeo, imagem, texto, marketing, vendas e código. Copie, troque os colchetes e cole na IA. R$27, pagamento único." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f8f7;
+        --surface: #ffffff;
+        --surface-2: #eef0ee;
+        --ink: #101623;
+        --ink-2: #454e5e;
+        --ink-3: #79828f;
+        --line: rgba(16, 22, 35, 0.1);
+        --accent: #0b7d99;
+        --accent-ink: #0b7d99;
+        --btn-bg: #0b7d99;
+        --btn-fg: #ffffff;
+        --field-bg: #ffffff;
+        --ok-bg: #eef0ee;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0e1a;
+          --surface: #10182b;
+          --surface-2: #16203a;
+          --ink: #eef1f6;
+          --ink-2: #a9b2c2;
+          --ink-3: #6f7a8d;
+          --line: rgba(238, 241, 246, 0.1);
+          --accent: #22c8e5;
+          --accent-ink: #22c8e5;
+          --btn-bg: #22c8e5;
+          --btn-fg: #06222e;
+          --field-bg: #0d1424;
+          --ok-bg: #10182b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        -webkit-font-smoothing: antialiased;
+      }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+      section { padding: 72px 0; }
+      h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; }
+      h2 { font-size: clamp(26px, 4vw, 36px); margin-bottom: 16px; }
+      p { margin: 0; }
+      .sec-head { max-width: 640px; margin-bottom: 40px; }
+      .sec-head p { color: var(--ink-2); }
+      .meta {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 13px;
+        color: var(--ink-3);
+      }
+      .meta .br { color: var(--accent-ink); }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 64px 0 80px; }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .hero .meta { margin-bottom: 24px; }
+      .hero h1 { font-size: clamp(32px, 5.2vw, 52px); margin-bottom: 20px; }
+      .hero .sub { color: var(--ink-2); font-size: 19px; max-width: 34em; margin-bottom: 32px; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 52px;
+        padding: 14px 28px;
+        border: 0;
+        border-radius: 10px;
+        background: var(--btn-bg);
+        color: var(--btn-fg);
+        font: inherit;
+        font-weight: 600;
+        font-size: 17px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.15s ease, transform 0.1s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .hero .under { margin-top: 16px; font-size: 14px; color: var(--ink-3); }
+      .sheet {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 12px;
+        box-shadow: 0 16px 40px rgba(10, 14, 26, 0.14);
+      }
+      .sheet img { display: block; width: 100%; height: auto; border-radius: 2px; }
+      .sheet figcaption { padding: 12px 4px 4px; font-size: 13px; color: var(--ink-3); }
+      .hero .sheet { max-width: 420px; justify-self: end; }
+
+      /* ---------- Para quem é ---------- */
+      .who-list { border-top: 1px solid var(--line); }
+      .who-row {
+        display: grid;
+        grid-template-columns: 56px 1fr;
+        gap: 16px;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--line);
+        align-items: baseline;
+      }
+      .who-row .n { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: var(--accent-ink); }
+      .who-row h3 { font-size: 19px; margin-bottom: 4px; }
+      .who-row p { color: var(--ink-2); font-size: 16px; }
+
+      /* ---------- Conteúdo ---------- */
+      .cat-list { border-top: 1px solid var(--line); margin-bottom: 56px; }
+      .cat-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px 24px;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--line);
+        align-items: baseline;
+      }
+      .cat-row .name { font-size: 20px; font-weight: 600; }
+      .cat-row .count { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: var(--ink-2); white-space: nowrap; }
+      .cat-row .sample {
+        grid-column: 1 / -1;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 14px;
+        color: var(--ink-3);
+      }
+      .cat-row .sample .br { color: var(--accent-ink); }
+      .prints {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        align-items: start;
+      }
+      .prints .sheet { box-shadow: 0 10px 28px rgba(10, 14, 26, 0.1); }
+
+      /* ---------- Bônus ---------- */
+      .bonus-grid {
+        display: grid;
+        grid-template-columns: 1fr 0.9fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .bonus-grid h2 { margin-bottom: 16px; }
+      .bonus-grid p.lead { color: var(--ink-2); max-width: 34em; margin-bottom: 24px; }
+      .bonus-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .bonus-list li {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--ink-2);
+        font-size: 16px;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .bonus-list li span:last-child { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: var(--ink); white-space: nowrap; }
+      .bonus-grid .sheet { max-width: 360px; justify-self: end; }
+
+      /* ---------- Como funciona ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+      .step .n {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 14px;
+        color: var(--accent-ink);
+        display: block;
+        margin-bottom: 12px;
+      }
+      .step h3 { font-size: 19px; margin-bottom: 8px; }
+      .step p { color: var(--ink-2); font-size: 16px; }
+      .status-chip {
+        display: inline-block;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 13px;
+        padding: 4px 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--surface-2);
+        color: var(--ink);
+      }
+
+      /* ---------- Pedido ---------- */
+      .order-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 56px;
+        align-items: start;
+      }
+      .price { font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; }
+      .price-note { color: var(--ink-2); margin-top: 12px; max-width: 26em; }
+      .price-list { margin: 28px 0 0; padding: 0; list-style: none; }
+      .price-list li {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--ink-2);
+        font-size: 16px;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .price-list li span:last-child { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: var(--ink); white-space: nowrap; }
+      form.order {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 28px;
+      }
+      form.order h3 { font-size: 20px; margin-bottom: 20px; }
+      .field { margin-bottom: 20px; }
+      .field label { display: block; font-weight: 500; font-size: 15px; margin-bottom: 8px; }
+      .field input[type="text"], .field select {
+        width: 100%;
+        min-height: 48px;
+        padding: 10px 14px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--field-bg);
+        color: var(--ink);
+        font: inherit;
+        font-size: 16px;
+      }
+      .addons { border-top: 1px solid var(--line); padding-top: 20px; margin-bottom: 20px; }
+      .addons .legend { font-weight: 500; font-size: 15px; margin-bottom: 4px; }
+      .addons .hint { font-size: 14px; color: var(--ink-3); margin-bottom: 12px; }
+      .addon {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 48px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        margin-bottom: 8px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      .addon input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; }
+      .addon .ap { margin-left: auto; font-family: "IBM Plex Mono", monospace; font-size: 14px; white-space: nowrap; }
+      .total-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        border-top: 1px solid var(--line);
+        padding-top: 16px;
+        margin-bottom: 20px;
+      }
+      .total-row .t { font-weight: 600; }
+      .total-row .v { font-family: "IBM Plex Mono", monospace; font-size: 22px; font-weight: 500; }
+      form.order .btn { width: 100%; }
+      .or-divider {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 20px 0 16px;
+        color: var(--ink-3);
+        font-size: 14px;
+      }
+      .or-divider::before, .or-divider::after {
+        content: "";
+        flex: 1;
+        border-top: 1px solid var(--line);
+      }
+      .btn-card {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 52px;
+        padding: 14px 28px;
+        border: 1px solid var(--accent);
+        border-radius: 10px;
+        background: transparent;
+        color: var(--accent-ink);
+        font-weight: 600;
+        font-size: 17px;
+        text-decoration: none;
+        transition: background-color 0.15s ease;
+      }
+      .btn-card:hover { background: var(--surface-2); }
+      .card-note { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
+      .form-err { display: none; color: #b3261e; font-size: 14px; margin-bottom: 12px; }
+      @media (prefers-color-scheme: dark) { .form-err { color: #f2b8b5; } }
+
+      .order-done {
+        display: none;
+        background: var(--ok-bg);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 28px;
+      }
+      .order-done h3 { font-size: 20px; margin-bottom: 16px; }
+      .order-done dl { margin: 0 0 20px; }
+      .order-done .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 16px;
+      }
+      .order-done dt { color: var(--ink-2); }
+      .order-done dd { margin: 0; font-family: "IBM Plex Mono", monospace; font-size: 15px; text-align: right; }
+      .order-done p { color: var(--ink-2); font-size: 16px; margin-bottom: 20px; }
+      .btn-quiet {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 10px 18px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: transparent;
+        color: var(--ink);
+        font: inherit;
+        font-weight: 500;
+        font-size: 15px;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+      }
+      .btn-quiet:hover { background: var(--surface-2); }
+
+      /* ---------- FAQ ---------- */
+      .faq { border-top: 1px solid var(--line); max-width: 760px; }
+      .faq details { border-bottom: 1px solid var(--line); }
+      .faq summary {
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        padding: 14px 0;
+        font-weight: 500;
+        font-size: 18px;
+        cursor: pointer;
+        list-style: none;
+      }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary::after { content: "+"; margin-left: auto; font-family: "IBM Plex Mono", monospace; color: var(--ink-3); padding-left: 16px; }
+      .faq details[open ] summary::after { content: "–"; }
+      .faq details p { color: var(--ink-2); padding: 0 0 20px; max-width: 38em; }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 32px 0 40px;
+        color: var(--ink-3);
+        font-size: 14px;
+      }
+      footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
+
+      @media (max-width: 860px) {
+        section { padding: 56px 0; }
+        .hero { padding: 40px 0 56px; }
+        .hero-grid, .order-grid, .bonus-grid { grid-template-columns: 1fr; gap: 40px; }
+        .bonus-grid .sheet { justify-self: start; }
+        .hero .sheet { justify-self: start; max-width: 340px; }
+        .prints { grid-template-columns: 1fr; max-width: 420px; }
+        .steps { grid-template-columns: 1fr; gap: 28px; }
+        .hero .btn { width: 100%; }
+      }
+      @media (max-width: 560px) {
+        .price-list li, .bonus-list li { flex-direction: column; gap: 2px; }
+        .price-list li span:last-child, .bonus-list li span:last-child { white-space: normal; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <!-- Hero: a dor na primeira dobra -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="meta">pack digital <span class="br">·</span> PDF com 21 páginas <span class="br">·</span> 100 prompts em pt-BR</p>
+            <h1>Você perde horas escrevendo prompt do zero para cada vídeo, imagem e texto?</h1>
+            <p class="sub">O pack traz 100 prompts prontos para copiar, trocar o que está entre colchetes e colar na IA — roteiros, thumbnails, posts, páginas de venda e código, sem começar da página em branco.</p>
+            <a class="btn" href="#pedido">Quero os 100 prompts — R$27</a>
+            <p class="under">Pagamento único, sem assinatura. Pedido confirmado manualmente antes do pagamento.</p>
+          </div>
+          <figure class="sheet" style="margin:0">
+            <img src="assets/pdf-capa.png" alt="Capa real do PDF do Pack de 100 Prompts Prontos: vídeo, imagem, texto, marketing, vendas e código" width="910" height="1287" />
+            <figcaption>Capa do PDF que você recebe — página 1 de 21</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Para quem é -->
+      <section style="padding-top:8px">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Para quem é</h2>
+            <p>Para quem produz com IA todo dia e não quer travar na hora de pedir.</p>
+          </div>
+          <div class="who-list">
+            <div class="who-row">
+              <span class="n">01</span>
+              <div>
+                <h3>Criadores de conteúdo</h3>
+                <p>Roteiros de vídeo longo e Shorts, ganchos de abertura, títulos e ideias de série já estruturados.</p>
+              </div>
+            </div>
+            <div class="who-row">
+              <span class="n">02</span>
+              <div>
+                <h3>Quem faz vídeos e posts todos os dias</h3>
+                <p>Thumbnails, legendas, descrições e posts saem do mesmo lugar, sem reinventar o pedido a cada publicação.</p>
+              </div>
+            </div>
+            <div class="who-row">
+              <span class="n">03</span>
+              <div>
+                <h3>Quem vende com IA</h3>
+                <p>Páginas de venda, ofertas, respostas a objeções, atendimento e campanhas de marketing prontos para adaptar.</p>
+              </div>
+            </div>
+            <div class="who-row">
+              <span class="n">04</span>
+              <div>
+                <h3>Programadores e quem automatiza</h3>
+                <p>Páginas em HTML, formulários com validação, scripts e automações de planilha descritos prompt a prompt.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- O que tem dentro -->
+      <section style="padding-top:8px">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>O que tem dentro</h2>
+            <p>100 prompts originais em português, em 6 categorias. Cada um traz o texto completo para copiar e uma dica de uso. Abaixo, páginas reais do PDF.</p>
+          </div>
+          <div class="cat-list">
+            <div class="cat-row">
+              <span class="name">Vídeo</span>
+              <span class="count">17 prompts</span>
+              <span class="sample">“Escreva o roteiro completo de um vídeo de 8 a 10 minutos sobre <span class="br">[tema]</span>, para o público <span class="br">[descreva o público]</span>”</span>
+            </div>
+            <div class="cat-row">
+              <span class="name">Imagem</span>
+              <span class="count">17 prompts</span>
+              <span class="sample">Thumbnails, capas, posts, logos e mockups</span>
+            </div>
+            <div class="cat-row">
+              <span class="name">Texto</span>
+              <span class="count">17 prompts</span>
+              <span class="sample">Posts, e-mails, artigos, legendas e descrições</span>
+            </div>
+            <div class="cat-row">
+              <span class="name">Marketing</span>
+              <span class="count">17 prompts</span>
+              <span class="sample">Conteúdo, lançamento, persona e funil</span>
+            </div>
+            <div class="cat-row">
+              <span class="name">Vendas</span>
+              <span class="count">16 prompts</span>
+              <span class="sample">Páginas, ofertas, objeções e atendimento</span>
+            </div>
+            <div class="cat-row">
+              <span class="name">Código</span>
+              <span class="count">16 prompts</span>
+              <span class="sample">“Crie uma página de vendas simples em HTML e CSS para <span class="br">[produto]</span> por <span class="br">[preço]</span>”</span>
+            </div>
+          </div>
+          <div class="prints">
+            <figure class="sheet" style="margin:0">
+              <img src="assets/pdf-indice.png" alt="Página 2 do PDF: como usar o pack e a lista das 6 categorias com a quantidade de prompts" width="910" height="1287" loading="lazy" />
+              <figcaption>Página 2 — como usar o pack e o que vem dentro</figcaption>
+            </figure>
+            <figure class="sheet" style="margin:0">
+              <img src="assets/pdf-video.png" alt="Página 3 do PDF: categoria Vídeo, com os prompts de roteiro, gancho de abertura e roteiro de Short" width="910" height="1287" loading="lazy" />
+              <figcaption>Página 3 — categoria Vídeo, prompts 1 a 7</figcaption>
+            </figure>
+            <figure class="sheet" style="margin:0">
+              <img src="assets/pdf-codigo.png" alt="Página 18 do PDF: categoria Código, com prompts de página de vendas, landing page e automação de planilha" width="910" height="1287" loading="lazy" />
+              <figcaption>Página 18 — categoria Código, prompts 85 a 91</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bônus gratuito -->
+      <section style="padding-top:8px">
+        <div class="wrap bonus-grid">
+          <div>
+            <p class="meta" style="margin-bottom:16px">bônus <span class="br">·</span> grátis com o pack</p>
+            <h2>E você ainda leva o ebook “O Primeiro Infoproduto”</h2>
+            <p class="lead">Um guia rápido para vender sua primeira cópia: do tema à primeira venda em 7 dias, em um passo a passo simples e direto, para quem está começando do zero. Ele entra como bônus de quem compra o pack — sem custo extra.</p>
+            <ul class="bonus-list">
+              <li><span>O Primeiro Infoproduto (PDF, 11 páginas)</span><span>grátis</span></li>
+              <li><span>Conteúdo</span><span>10 capítulos + checklist de 7 dias</span></li>
+              <li><span>Entrega</span><span>junto com o pack, após a confirmação</span></li>
+            </ul>
+          </div>
+          <figure class="sheet" style="margin:0">
+            <img src="assets/bonus-capa.png" alt="Capa real do ebook bônus O Primeiro Infoproduto: guia rápido para vender sua primeira cópia" width="910" height="1287" loading="lazy" />
+            <figcaption>Capa do ebook bônus — página 1 de 11</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Como funciona a compra -->
+      <section style="padding-top:8px">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Como funciona a compra</h2>
+            <p>No pedido manual, o pedido é conferido por uma pessoa antes de qualquer pagamento — você só paga depois da confirmação. Prefere pagar na hora? O pack também pode ser pago com cartão pelo Stripe, no botão ao lado do formulário.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span class="n">passo 1</span>
+              <h3>Você faz o pedido</h3>
+              <p>Preenche seu nome e a forma de pagamento — Pix no Brasil ou PayPal fora — no formulário abaixo.</p>
+            </div>
+            <div class="step">
+              <span class="n">passo 2</span>
+              <h3>Pedido em confirmação</h3>
+              <p>Você recebe o código do pedido com o status <span class="status-chip">Aguardando confirmação do Guilherme</span></p>
+            </div>
+            <div class="step">
+              <span class="n">passo 3</span>
+              <h3>Pagamento e entrega</h3>
+              <p>Depois da confirmação, você recebe os dados para pagar. Pago e conferido, o PDF é enviado para você manualmente.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preço e pedido -->
+      <section id="pedido" style="padding-top:8px">
+        <div class="wrap order-grid">
+          <div>
+            <p class="meta" style="margin-bottom:16px">preço de lançamento <span class="br">·</span> por tempo limitado</p>
+            <p class="price">R$27</p>
+            <p class="price-note">Pagamento único pelo pack completo. Sem mensalidade, sem assinatura e sem custo extra para usar os prompts quantas vezes quiser.</p>
+            <ul class="price-list">
+              <li><span>Pack de 100 Prompts Prontos (PDF)</span><span>R$27</span></li>
+              <li><span>Bônus: ebook O Primeiro Infoproduto (PDF)</span><span>grátis</span></li>
+              <li><span>Entrega</span><span>manual, após a confirmação</span></li>
+              <li><span>Pagamento</span><span>Pix ou PayPal após a confirmação · cartão (Stripe) na hora</span></li>
+            </ul>
+          </div>
+          <div>
+            <form class="order" id="orderForm" novalidate>
+              <h3>Fazer o pedido</h3>
+              <p class="form-err" id="formErr">Preencha seu nome completo para gerar o pedido.</p>
+              <div class="field">
+                <label for="fName">Seu nome</label>
+                <input type="text" id="fName" name="nome" autocomplete="name" placeholder="Nome e sobrenome" />
+              </div>
+              <div class="field">
+                <label for="fPay">Forma de pagamento</label>
+                <select id="fPay" name="pagamento">
+                  <option value="Pix">Pix (Brasil)</option>
+                  <option value="PayPal">PayPal (fora do Brasil)</option>
+                </select>
+              </div>
+              <div class="addons">
+                <p class="legend">Quer aproveitar e levar vídeos junto?</p>
+                <p class="hint">Opcional. Os pacotes entram no mesmo pedido e na mesma confirmação.</p>
+                <label class="addon"><input type="checkbox" class="addon-check" data-name="Vídeo Único" data-price="97" /> Vídeo Único <span class="ap">+ R$97</span></label>
+                <label class="addon"><input type="checkbox" class="addon-check" data-name="3 Vídeos" data-price="247" /> 3 Vídeos <span class="ap">+ R$247</span></label>
+                <label class="addon"><input type="checkbox" class="addon-check" data-name="5 Vídeos + Thumbnails" data-price="397" /> 5 Vídeos + Thumbnails <span class="ap">+ R$397</span></label>
+              </div>
+              <div class="total-row">
+                <span class="t">Total do pedido</span>
+                <span class="v" id="totalOut">R$27</span>
+              </div>
+              <button class="btn" type="submit">Fazer meu pedido</button>
+              <div class="or-divider">ou pague agora</div>
+              <a class="btn-card" href="https://buy.stripe.com/14AbJ14Kc7ZE3lD1GqbII00" target="_blank" rel="noopener">Pagar com cartão — R$27</a>
+              <p class="card-note">Pagamento direto e seguro pelo Stripe, só pelo pack (R$27). Os pacotes de vídeo entram pelo pedido manual acima.</p>
+            </form>
+            <div class="order-done" id="orderDone" role="status">
+              <h3>Pedido registrado</h3>
+              <dl>
+                <div class="row"><dt>Código do pedido</dt><dd id="dCode">—</dd></div>
+                <div class="row"><dt>Nome</dt><dd id="dName">—</dd></div>
+                <div class="row"><dt>Itens</dt><dd id="dItems">—</dd></div>
+                <div class="row"><dt>Forma de pagamento</dt><dd id="dPay">—</dd></div>
+                <div class="row"><dt>Total</dt><dd id="dTotal">—</dd></div>
+                <div class="row"><dt>Status</dt><dd><span class="status-chip">Aguardando confirmação do Guilherme</span></dd></div>
+              </dl>
+              <p>Guarde o código do pedido. Os dados de pagamento (Pix ou PayPal) são enviados somente depois da confirmação, e o PDF chega após a conferência do pagamento. Copie o resumo abaixo e envie para a loja para agilizar a confirmação.</p>
+              <button class="btn-quiet" type="button" id="copyBtn">Copiar resumo do pedido</button>
+              <span class="meta" id="copyOk" style="margin-left:12px"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section style="padding-top:8px">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Perguntas frequentes</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Como eu recebo o pack?</summary>
+              <p>Depois que seu pedido é confirmado e o pagamento é conferido, o PDF é enviado para você manualmente. O pedido começa com o status “Aguardando confirmação do Guilherme” — guarde o código que aparece ao fazer o pedido.</p>
+            </details>
+            <details>
+              <summary>O bônus “O Primeiro Infoproduto” vem junto?</summary>
+              <p>Sim. Quem compra o pack leva o ebook de bônus, sem custo extra: um guia rápido de 11 páginas, com 10 capítulos e um checklist de 7 dias, para sair do tema à primeira venda. Ele é enviado junto com o PDF do pack, depois da confirmação do pedido e da conferência do pagamento.</p>
+            </details>
+            <details>
+              <summary>Quais são as formas de pagamento?</summary>
+              <p>Três opções: cartão pelo Stripe, Pix e PayPal. O cartão paga na hora, só pelo pack de R$27, pelo botão “Pagar com cartão” ao lado do formulário. No Pix (Brasil) e no PayPal (fora do Brasil), o pedido é manual: os dados de pagamento aparecem só depois da confirmação do pedido, nunca antes.</p>
+            </details>
+            <details>
+              <summary>Precisa de assinatura ou mensalidade?</summary>
+              <p>Não. É um pagamento único de R$27 pelo PDF completo, e os prompts são seus para usar quantas vezes quiser.</p>
+            </details>
+            <details>
+              <summary>Os prompts são em português?</summary>
+              <p>Sim, os 100 prompts são originais em português brasileiro, prontos para copiar e colar.</p>
+            </details>
+            <details>
+              <summary>Funciona em qual IA?</summary>
+              <p>Em qualquer IA de texto ou imagem — ChatGPT, Claude, Gemini, Copilot e outras. É só copiar o prompt, trocar o que está entre colchetes pelo seu tema, produto ou público, e colar.</p>
+            </details>
+            <details>
+              <summary>Os prompts garantem views ou vendas?</summary>
+              <p>Não, e o próprio pack diz isso na página 2: nenhum prompt garante views, vendas ou resultado. O que ele faz é dar um ponto de partida pronto, para você produzir mais rápido em vez de começar da página em branco.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>Cyber Cultura · Zvokra Studio IA</span>
+        <span class="mono">pack de 100 prompts prontos · R$27 · pagamento único</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var BASE = 27;
+        var checks = Array.prototype.slice.call(document.querySelectorAll(".addon-check"));
+        var totalOut = document.getElementById("totalOut");
+        var form = document.getElementById("orderForm");
+        var done = document.getElementById("orderDone");
+        var err = document.getElementById("formErr");
+        var summaryText = "";
+
+        function fmt(v) { return "R$" + v; }
+        function total() {
+          return checks.reduce(function (sum, c) {
+            return sum + (c.checked ? parseInt(c.getAttribute("data-price"), 10) : 0);
+          }, BASE);
+        }
+        function refresh() { totalOut.textContent = fmt(total()); }
+        checks.forEach(function (c) { c.addEventListener("change", refresh); });
+        refresh();
+
+        form.addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          var name = document.getElementById("fName").value.trim();
+          if (name.split(/\s+/).filter(Boolean).length < 2) {
+            err.style.display = "block";
+            document.getElementById("fName").focus();
+            return;
+          }
+          err.style.display = "none";
+          var pay = document.getElementById("fPay").value;
+          var items = ["Pack de 100 Prompts Prontos"];
+          checks.forEach(function (c) {
+            if (c.checked) items.push(c.getAttribute("data-name"));
+          });
+          var code = "PKT-" + new Date().getFullYear() + "-" + Math.floor(1000 + Math.random() * 9000);
+          document.getElementById("dCode").textContent = code;
+          document.getElementById("dName").textContent = name;
+          document.getElementById("dItems").textContent = items.join(", ");
+          document.getElementById("dPay").textContent = pay;
+          document.getElementById("dTotal").textContent = fmt(total());
+          summaryText =
+            "Pedido " + code + "\n" +
+            "Nome: " + name + "\n" +
+            "Itens: " + items.join(", ") + "\n" +
+            "Forma de pagamento: " + pay + "\n" +
+            "Total: " + fmt(total()) + "\n" +
+            "Status: Aguardando confirmação do Guilherme";
+          form.style.display = "none";
+          done.style.display = "block";
+          done.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+
+        document.getElementById("copyBtn").addEventListener("click", function () {
+          var ok = document.getElementById("copyOk");
+          function mark() { ok.textContent = "resumo copiado"; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(summaryText).then(mark, function () { fallback(); });
+          } else { fallback(); }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = summaryText;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); mark(); } catch (e) { ok.textContent = "copie o código do pedido acima"; }
+            document.body.removeChild(ta);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
